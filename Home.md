@@ -1,1 +1,1 @@
-test
+- [エラー時Slack通知](https://github.com/zuka-e/laravel-next-task-spa/wiki/%E3%82%A8%E3%83%A9%E3%83%BC%E6%99%82Slack%E9%80%9A%E7%9F%A5)
